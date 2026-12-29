@@ -1,0 +1,59 @@
+
+ecommerce-storefront/
+│
+├── public/
+│   └── favicon.svg
+│
+├── src/
+│   │
+│   ├── assets/
+│   │   └── images/
+│   │
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Footer.jsx
+│   │   ├── ProductCard.jsx
+│   │   ├── ProductList.jsx
+│   │   ├── SearchBar.jsx
+│   │   ├── CategoryFilter.jsx
+│   │   ├── SortDropdown.jsx
+│   │   ├── CartItem.jsx
+│   │   ├── CartSummary.jsx
+│   │   ├── Loader.jsx
+│   │   ├── ErrorMessage.jsx
+│   │   └── EmptyCart.jsx
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── ProductDetails.jsx
+│   │   ├── Cart.jsx
+│   │   └── NotFound.jsx
+│   │
+│   ├── context/
+│   │   └── CartContext.jsx
+│   │
+│   ├── hooks/
+│   │   └── useProducts.js
+│   │
+│   ├── services/
+│   │   └── productService.js
+│   │
+│   ├── utils/
+│   │   └── cartUtils.js
+│   │
+│   ├── styles/
+│   │   ├── global.css
+│   │   ├── Navbar.css
+│   │   ├── ProductCard.css
+│   │   ├── Home.css
+│   │   ├── ProductDetails.css
+│   │   └── Cart.css
+│   │
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+└── README.md
